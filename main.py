@@ -2,7 +2,7 @@
 """Last Cookie Excuse: writes one funny excuse line to /output/entry.txt."""
 import os
 
-LINE = 'I was saving it for later, but later arrived early — wearing my face and holding a glass of milk.'
+LINE = 'I was saving it for later, but later showed up early — wearing my face and holding a glass of milk.'
 
 def main():
     out = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
